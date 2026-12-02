@@ -78,3 +78,9 @@ src/
 ## Deployment
 
 Deployed on **Vercel** with **Neon** PostgreSQL. Push to `master` to trigger auto-deploy.
+
+## Licence
+
+AGPL-3.0-only. See `LICENSE`.
+
+Copyright (c) 2026 Oshy Labs Ltd.
